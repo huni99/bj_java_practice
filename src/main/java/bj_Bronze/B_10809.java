@@ -28,10 +28,18 @@ public class B_10809 {
         }
 
         for(int i=0; i<word.length();i++){
-            arr.con
+            int index= arr.indexOf(word.charAt(i));
+            if(result[index] ==-1) {
+                result[index] = i;
+            }
 
-            word.charAt(i)
         }
+
+        for(int a :result ){
+            bw.append(a+" ");
+        }
+        bw.flush();
+
 
 
 
