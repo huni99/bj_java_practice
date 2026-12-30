@@ -1,4 +1,4 @@
-package bj_Bronze;
+package bj_class1_2;
 
 public class Main {
 

@@ -1,4 +1,4 @@
-package bj_Bronze;
+package bj_class1_2;
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
